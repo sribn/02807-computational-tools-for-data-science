@@ -1,4 +1,4 @@
-"""Experiment plumbing for recommender.ipynb: build each recommender from its settings, score it,
+"""Experiment plumbing for Part 3 of steam_recommender.ipynb: build each recommender from its settings, score it,
 choose settings with one rule for every method, and cache slow grids as CSV files.
 
 The tuning grids take hours, so every finished setting is appended to results/<grid>.csv and
