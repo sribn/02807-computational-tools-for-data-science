@@ -1,4 +1,4 @@
-# ALS recommender prototype (recommender/, recommender.ipynb, tests/)
+# Recommender package, notebook and tests (recommender/, steam_recommender.ipynb, tests/)
 numpy>=2.0
 scipy>=1.13
 pandas>=2.2
